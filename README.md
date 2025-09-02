@@ -38,4 +38,3 @@ Using random choice
 
 Tracking state & resetting collections
 
-Would you like me to also add some badges (like Python version, license, fun emoji badges) to make it look even more professional for GitHub?
